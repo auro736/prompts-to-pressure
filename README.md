@@ -17,7 +17,7 @@ The paper proposes a multi-agent LLM-based framework for the automated generatio
 - **Code Fixer** – debugs compilation and runtime errors by analyzing error logs.
 - **Refiner** – analyzes profiling metrics and produces optimization directives for the next generation round.
 
-This repository collectsthe sytstem prompts, which encode the agents' roles, constraints, and output format.
+This repository collects the sytstem prompts, which encode the agents' roles, constraints, and output format.
 
 ---
 
@@ -39,8 +39,5 @@ The framework autonomously generates and iteratively refines a CUDA workload com
 
 The original GPU-Burn C++ implementation is injected as the starting point. Agents are configured to explore PTX-based alternatives integrated into the existing C++ codebase and compiled with `g++`.
 
----
-
-## Citation
 
 
